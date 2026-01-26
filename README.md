@@ -1,7 +1,5 @@
 # Tokyo Night OLED
 
-A Tokyo Night OLED variant for Omarchy theme.
-
 ![Preview](preview.png)
 
 ## Installation

@@ -2,7 +2,7 @@
 # By: Pascal Jaeger
 
 # Main bg
-theme[main_bg]="#000000"
+theme[main_bg]="#1a1b26"
 
 # Main text color
 theme[main_fg]="#cfc9c2"
